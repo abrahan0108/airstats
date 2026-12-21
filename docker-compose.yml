@@ -1,0 +1,25 @@
+services:
+  dbt:
+    build:
+      context: .
+      dockerfile: Dockerfile.dbt
+    image: airstats-dbt:local
+    volumes:
+      - ./airstats:/usr/app/airstats
+      - ./profiles:/root/.dbt
+      - ./data:/data
+    working_dir: /usr/app/airstats
+    environment:
+      DBT_PROFILES_DIR: /root/.dbt
+      GCP_PROJECT_ID: ${GCP_PROJECT_ID:-}
+    profiles: ["dbt"]
+
+  duckdb-cli:
+    image: duckdb/duckdb:latest
+    volumes:
+      - ./data:/data
+    working_dir: /data
+    stdin_open: true
+    tty: true
+    entrypoint: ["duckdb", "/data/airstats.duckdb"]
+    profiles: ["cli"]

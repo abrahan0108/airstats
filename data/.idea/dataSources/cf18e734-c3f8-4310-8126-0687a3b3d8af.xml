@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataSource name="airstats.db">
+  <database-model serializer="dbm" dbms="DUCKDB" family-id="DUCKDB" format-version="4.55">
+    <root id="1">
+      <Dbms>DUCKDB</Dbms>
+      <DefaultCasing>exact</DefaultCasing>
+      <ServerVersion>1.0</ServerVersion>
+    </root>
+    <database id="2" parent="1" name="airstats">
+      <Current>1</Current>
+    </database>
+    <database id="3" parent="1" name="system"/>
+    <database id="4" parent="1" name="temp"/>
+    <schema id="5" parent="2" name="CONS"/>
+    <schema id="6" parent="2" name="RAW">
+      <LastIntrospectionLocalTimestamp>2026-12-21.18:22:06</LastIntrospectionLocalTimestamp>
+    </schema>
+    <schema id="7" parent="2" name="STG">
+      <LastIntrospectionLocalTimestamp>2026-12-21.18:22:06</LastIntrospectionLocalTimestamp>
+    </schema>
+    <schema id="8" parent="2" name="main">
+      <Current>1</Current>
+      <LastIntrospectionLocalTimestamp>2026-12-21.18:22:06</LastIntrospectionLocalTimestamp>
+    </schema>
+    <table id="9" parent="8" name="my_first_dbt_model"/>
+    <column id="10" parent="9" name="id">
+      <Position>1</Position>
+      <StoredType>INTEGER|4s</StoredType>
+    </column>
+  </database-model>
+</dataSource>
