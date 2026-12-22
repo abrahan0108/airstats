@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="89e329b8-bf25-4828-80ad-fde41714561d" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/cf18e734-c3f8-4310-8126-0687a3b3d8af.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/cf18e734-c3f8-4310-8126-0687a3b3d8af.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airstats.sql" beforeDir="false" afterPath="$PROJECT_DIR$/airstats.sql" afterDir="false" />
-    </list>
+    <list default="true" id="89e329b8-bf25-4828-80ad-fde41714561d" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
