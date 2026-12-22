@@ -4,7 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="89e329b8-bf25-4828-80ad-fde41714561d" name="Changes" comment="" />
+    <list default="true" id="89e329b8-bf25-4828-80ad-fde41714561d" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../airstats/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../airstats/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../airstats/dbt_project.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../airstats/dbt_project.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../airstats/models/example/my_first_dbt_model.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../airstats/models/example/my_second_dbt_model.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../airstats/models/example/schema.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/cf18e734-c3f8-4310-8126-0687a3b3d8af.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/cf18e734-c3f8-4310-8126-0687a3b3d8af.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,27 +25,32 @@
       <entry key="cf18e734-c3f8-4310-8126-0687a3b3d8af" value="" />
     </colors>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NnF8G0zDrWO0QVJ279P9f9HMNO" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "last_opened_file_path": "C:/Users/f8abr"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/f8abr&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "duckdb"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;duckdb&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="89e329b8-bf25-4828-80ad-fde41714561d" name="Changes" comment="" />
