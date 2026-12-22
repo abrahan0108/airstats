@@ -200,3 +200,19 @@ WHERE ident = 'US-3302'
 
 SELECT * FROM "airstats"."main"."scd_silver_airports"
 WHERE airport_ident = 'US-3302';
+
+-- Agrega el snapshot de scd_silver_runways
+SELECT * FROM main.silver_runways;
+
+SELECT * FROM main.scd_silver_runways;
+
+SELECT
+    runway_id,
+    -- airport_ident,
+    runway_length_ft,
+    runway_width_ft
+FROM main.silver_runways
+WHERE
+    (runway_length_ft IS NOT NULL AND runway_length_ft <= 0)
+    OR (runway_width_ft IS NOT NULL AND runway_width_ft <= 0)
+
